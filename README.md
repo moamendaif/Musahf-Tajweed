@@ -3,22 +3,24 @@
   Musahf Tajweed
 </h1>
 
-<p align="center"><b>The color-coded Tajweed Mushaf on your Mac, with real page turns.</b></p>
+<p align="center"><b>The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.</b></p>
 
 <p align="center">
-  <img src="assets/banner.jpg" alt="Musahf Tajweed showing two facing pages of Surat Al-Kahf" width="100%">
+  <img src="assets/banner.jpg" alt="Musahf Tajweed on a Mac and on Windows, showing two facing pages of Surat Al-Kahf" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest"><img src="https://img.shields.io/github/v/release/moamendaif/Musahf-Tajweed?label=version&color=2B6BFF" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-2B6BFF" alt="macOS 14 or later">
-  <img src="https://img.shields.io/badge/Apple%20Silicon%20%26%20Intel-universal-2B6BFF" alt="Apple Silicon and Intel">
+  <img src="https://img.shields.io/badge/Windows-11-2B6BFF" alt="Windows 11">
   <img src="https://img.shields.io/badge/price-free-35E08A" alt="Free">
   <a href="https://github.com/moamendaif/Musahf-Tajweed/releases"><img src="https://img.shields.io/github/downloads/moamendaif/Musahf-Tajweed/total?color=1AA3A8" alt="Downloads"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"><b>⬇&nbsp; Download Musahf Tajweed for Mac</b></a>
+  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"><b>⬇&nbsp; Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe"><b>⬇&nbsp; Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="#install">How to install</a>
   &nbsp;·&nbsp;
@@ -27,7 +29,7 @@
 
 ---
 
-**Musahf Tajweed** brings the printed Tajweed Mushaf to your Mac. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.
+**Musahf Tajweed** brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.
 
 ## Features
 
@@ -40,20 +42,34 @@
 | **Go anywhere** | Surah, juz and page menus in the toolbar, plus search by surah name or page number. |
 | **Bookmarks** | Save as many places as you like, see them in one list, and jump back instantly. |
 | **Remembers your place** | Opens on the page you last read. |
-| **Light and dark** | Follows your Mac. Page colors are never inverted, so Tajweed colors keep their meaning. |
+| **Light and dark** | Follows your system, or pick one in Settings. Page colors are never inverted, so Tajweed colors keep their meaning. |
 | **Works offline** | Everything is inside the app. |
 
 ## Screenshots
 
+**Mac**
+
 <p align="center">
-  <img src="assets/window.jpg" alt="The reading window with the toolbar, the surah strip and two facing pages" width="100%">
+  <img src="assets/window.jpg" alt="The Mac reading window with the toolbar, the surah strip and two facing pages" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/page-turn.jpg" alt="A page turning from Al-Fatiha to Al-Baqarah" width="100%">
+  <img src="assets/page-turn.jpg" alt="A page turning from Al-Fatiha to Al-Baqarah on the Mac" width="100%">
+</p>
+
+**Windows**
+
+<p align="center">
+  <img src="assets/windows.jpg" alt="The Windows reading window in dark mode with a page turning in Surat Al-Kahf" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/windows-light.jpg" alt="The Windows reading window in light mode at the start of Surat Ya-Sin" width="100%">
 </p>
 
 ## Install
+
+### Mac
 
 1. **[Download Musahf-Tajweed.dmg](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg)** (about 350 MB) and open it.
 2. Drag **Musahf Tajweed** onto the **Applications** folder.
@@ -63,42 +79,62 @@
 
 > **Requirements:** macOS 14 Sonoma or later, on an Apple Silicon or Intel Mac.
 
+### Windows
+
+1. **[Download Musahf-Tajweed-Setup.exe](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe)** (about 400 MB) and open it.
+2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears because the app is new and not yet signed with a paid certificate.
+3. Click **Yes** to let the installer make changes, choose whether you want a desktop shortcut, and click **Install**.
+4. Open **Musahf Tajweed** from the Start menu.
+
+> **Requirements:** Windows 11, 64-bit (x64). The app uses Microsoft Edge WebView2, which comes with Windows 11.
+
 ## How to use
 
-| Action | How |
-|---|---|
-| Next page | **←** (left arrow), or drag the left page's corner |
-| Previous page | **→** (right arrow), or drag the right page's corner |
-| Go to a page | **⌘L**, or the page menu in the toolbar |
-| Go to a surah | **⇧⌘L**, the surah menu, or click it in the surah strip |
-| Go to a juz | **⌥⌘L**, or the juz menu |
-| Search | Type a surah name or a page number in the search field |
-| Bookmark the right page | **⌘D**, or the bookmark button in the toolbar |
-| Bookmark the left page | **⇧⌘D** |
-| Show all bookmarks | **⌘B** |
-| Settings | **⌘,** to choose the page-turn style and appearance |
+| Action | Mac | Windows |
+|---|---|---|
+| Next page | **←** (left arrow), or drag the left page's corner | **←**, or drag the left page's corner |
+| Previous page | **→** (right arrow), or drag the right page's corner | **→**, or drag the right page's corner |
+| Go to a page | **⌘L**, or the page menu in the toolbar | **Ctrl+L**, or the page menu |
+| Go to a surah | **⇧⌘L**, the surah menu, or click it in the surah strip | **Ctrl+Shift+L**, the surah menu, or the surah strip |
+| Go to a juz | **⌥⌘L**, or the juz menu | **Ctrl+J**, or the juz menu |
+| Search | Type a surah name or a page number in the search field | **Ctrl+F**, then type a surah name or page number |
+| Bookmark the right page | **⌘D**, or the bookmark button in the toolbar | **Ctrl+D**, or the bookmark button |
+| Bookmark the left page | **⇧⌘D** | **Ctrl+Shift+D** |
+| Show all bookmarks | **⌘B** | **Ctrl+B** |
+| Settings | **⌘,** to choose the page-turn style and appearance | **Ctrl+,** or the gear button |
+| Full screen | **⌃⌘F** | **F11** |
 
 ## Update
 
-Download the latest version from [Releases](https://github.com/moamendaif/Musahf-Tajweed/releases/latest) and drag it to Applications again, choosing **Replace**. Your bookmarks and last page are kept.
+- **Mac:** download the latest version from [Releases](https://github.com/moamendaif/Musahf-Tajweed/releases/latest) and drag it to Applications again, choosing **Replace**.
+- **Windows:** download the latest setup from [Releases](https://github.com/moamendaif/Musahf-Tajweed/releases/latest) and run it. It updates the installed app in place.
+
+Your bookmarks and last page are kept.
 
 ## Privacy
 
-- **Nothing leaves your Mac.** The app makes no internet requests and has no analytics or account.
-- Bookmarks and your last page are saved only on your Mac, in the app's preferences.
+- **Nothing leaves your computer.** The app makes no internet requests and has no analytics or account.
+- Bookmarks and your last page are saved only on your computer: in the app's preferences on the Mac, and in `%LOCALAPPDATA%\Musahf Tajweed` on Windows.
 
 ## Uninstall
+
+**Mac**
 
 1. Quit Musahf Tajweed.
 2. Move `/Applications/Musahf Tajweed.app` to the Trash.
 3. Optional: delete `~/Library/Preferences/app.mushaf.viewer.plist` to erase bookmarks and your last page.
 
+**Windows**
+
+1. Open **Settings → Apps → Installed apps**, find **Musahf Tajweed**, and click **Uninstall**.
+2. Optional: delete the folder `%LOCALAPPDATA%\Musahf Tajweed` to erase bookmarks and your last page.
+
 ## FAQ
 
 <details>
-<summary><b>Why does macOS warn me when I open it?</b></summary>
+<summary><b>Why does macOS or Windows warn me when I open it?</b></summary>
 
-Musahf Tajweed is not distributed through the App Store and isn't notarized by Apple yet, so macOS asks you to confirm the first time. Download it only from this page.
+Musahf Tajweed is not distributed through the App Store or the Microsoft Store and isn't signed with a paid certificate yet, so your system asks you to confirm the first time. Download it only from this page.
 </details>
 
 <details>
