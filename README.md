@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest"><img src="https://img.shields.io/github/v/release/moamendaif/Musahf-Tajweed?label=version&color=2B6BFF" alt="Latest version"></a>
-  <img src="https://img.shields.io/badge/macOS-14%2B-2B6BFF" alt="macOS 14 or later">
-  <img src="https://img.shields.io/badge/Windows-11-2B6BFF" alt="Windows 11">
-  <img src="https://img.shields.io/badge/price-free-35E08A" alt="Free">
-  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases"><img src="https://img.shields.io/github/downloads/moamendaif/Musahf-Tajweed/total?color=1AA3A8" alt="Downloads"></a>
+  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest"><img src="https://img.shields.io/github/v/release/moamendaif/Musahf-Tajweed?label=version&color=C9A227" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-1F7A4D" alt="macOS 14 or later">
+  <img src="https://img.shields.io/badge/Windows-11-1F7A4D" alt="Windows 11">
+  <img src="https://img.shields.io/badge/price-free-C9A227" alt="Free">
+  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases"><img src="https://img.shields.io/github/downloads/moamendaif/Musahf-Tajweed/total?color=1F7A4D" alt="Downloads"></a>
 </p>
 
 <p align="center">
