@@ -38,6 +38,7 @@ The app is free. If it helps you, you can **[support its development](https://mo
 | | |
 |---|---|
 | **The full Tajweed Mushaf** | All 604 pages, with the Tajweed rules marked in color. |
+| **HD pages** | Every page is high resolution (about 1280 × 2000 pixels), so colors, tashkeel and small marks stay sharp, even full screen. |
 | **Two facing pages** | Odd page on the right, even page on the left, read right to left. |
 | **Natural page turns** | A smooth page curl in both directions. Drag a page corner or use the arrow keys. |
 | **Surah strip** | All 114 surahs along the top. See where you are and jump in one click. |
@@ -47,6 +48,12 @@ The app is free. If it helps you, you can **[support its development](https://mo
 | **Light and dark** | Follows your system, or pick one in Settings. Page colors are never inverted, so Tajweed colors keep their meaning. |
 | **Works offline** | Everything is inside the app. |
 | **Automatic updates** | New versions download and install by themselves. You can turn this off in Settings. |
+
+## High-resolution pages
+
+<p align="center">
+  <img src="assets/hd-pages.jpg" alt="A page of Surat Al-Kahf with its first verses zoomed in, showing crisp Tajweed colors and tashkeel" width="100%">
+</p>
 
 ## Screenshots
 
