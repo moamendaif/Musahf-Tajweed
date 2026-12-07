@@ -31,6 +31,8 @@
 
 **Musahf Tajweed** brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.
 
+The app is free. If it helps you, you can **[support its development](https://moamendaif.github.io/support/)**.
+
 ## Features
 
 | | |
@@ -44,6 +46,7 @@
 | **Remembers your place** | Opens on the page you last read. |
 | **Light and dark** | Follows your system, or pick one in Settings. Page colors are never inverted, so Tajweed colors keep their meaning. |
 | **Works offline** | Everything is inside the app. |
+| **Automatic updates** | New versions download and install by themselves. You can turn this off in Settings. |
 
 ## Screenshots
 
@@ -101,19 +104,24 @@
 | Bookmark the right page | **⌘D**, or the bookmark button in the toolbar | **Ctrl+D**, or the bookmark button |
 | Bookmark the left page | **⇧⌘D** | **Ctrl+Shift+D** |
 | Show all bookmarks | **⌘B** | **Ctrl+B** |
-| Settings | **⌘,** to choose the page-turn style and appearance | **Ctrl+,** or the gear button |
+| Settings | **⌘,** for the page-turn style, appearance and updates | **Ctrl+,** or the gear button |
 | Full screen | **⌃⌘F** | **F11** |
 
 ## Update
 
-- **Mac:** download the latest version from [Releases](https://github.com/moamendaif/Musahf-Tajweed/releases/latest) and drag it to Applications again, choosing **Replace**.
-- **Windows:** download the latest setup from [Releases](https://github.com/moamendaif/Musahf-Tajweed/releases/latest) and run it. It updates the installed app in place.
+From version 1.3 the app updates itself. It checks for a new version a little after it opens and every few hours, downloads it in the background, and installs it:
 
-Your bookmarks and last page are kept.
+- **Mac:** when you quit the app, or right away with **Restart to Update** in Settings.
+- **Windows:** when you close the app, or right away with **Restart to update** in Settings. Windows asks once for permission (**Yes**), because the app is installed in Program Files.
+
+Every update is signed, and the app checks the signature and the file before installing anything. You can turn automatic updates off, or check now, in **Settings → Updates**. Your bookmarks and last page are kept.
+
+If you have version 1.2.1 or earlier, install 1.3 once by hand: on the Mac, drag the new app to Applications and choose **Replace**; on Windows, run the new setup.
 
 ## Privacy
 
-- **Nothing leaves your computer.** The app makes no internet requests and has no analytics or account.
+- **Nothing about you leaves your computer.** There are no analytics, ads or accounts.
+- The only internet request is the update check: the app reads two small files from this page's latest release on GitHub. It sends nothing about you or your reading. Turn off automatic updates in Settings to stop it.
 - Bookmarks and your last page are saved only on your computer: in the app's preferences on the Mac, and in `%LOCALAPPDATA%\Musahf Tajweed` on Windows.
 
 ## Uninstall
@@ -122,7 +130,7 @@ Your bookmarks and last page are kept.
 
 1. Quit Musahf Tajweed.
 2. Move `/Applications/Musahf Tajweed.app` to the Trash.
-3. Optional: delete `~/Library/Preferences/app.mushaf.viewer.plist` to erase bookmarks and your last page.
+3. Optional: delete `~/Library/Preferences/app.mushaf.viewer.plist` to erase bookmarks and your last page, and `~/Library/Application Support/Musahf Tajweed` if it exists.
 
 **Windows**
 
@@ -156,6 +164,8 @@ From the verified [Tanzil](https://tanzil.net) Quran metadata, used unmodified. 
 </details>
 
 ## Support
+
+Musahf Tajweed is free and has no ads. If you'd like to support its development, visit the **[support page](https://moamendaif.github.io/support/)**, or use the red **Support** button in the app.
 
 Found a bug or have an idea? [Open an issue](https://github.com/moamendaif/Musahf-Tajweed/issues) or email **moamendaif@gmail.com**.
 
