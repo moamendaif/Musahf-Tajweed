@@ -1,13 +1,13 @@
 <h1 align="center">
   <img src="assets/icon.png" alt="" width="128"><br>
-  Al-Mushaf Al-Mujawwad<br>
+  Mushaf Mujawwad<br>
   <sub>المصحف المجود</sub>
 </h1>
 
 <p align="center"><b>The color-coded Tajweed Mushaf for Mac and Windows, with real page turns.</b><br><sub>Formerly <i>Musahf Tajweed</i>. Same app, new name: your bookmarks and settings stay.</sub></p>
 
 <p align="center">
-  <img src="assets/banner.jpg" alt="Al-Mushaf Al-Mujawwad on a Mac and on Windows, showing two facing pages of Surat Al-Kahf" width="100%">
+  <img src="assets/banner.jpg" alt="Mushaf Mujawwad on a Mac and on Windows, showing two facing pages of Surat Al-Kahf" width="100%">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ---
 
-**Al-Mushaf Al-Mujawwad** brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.
+**Mushaf Mujawwad** brings the printed Tajweed Mushaf to your Mac or Windows PC. All 604 pages are laid out as two facing pages, right to left, just like holding the book. Turn pages with a natural paper curl, jump to any surah, juz or page, and keep bookmarks for reading and memorization. No account, no ads, no internet needed.
 
 The app is free. If it helps you, you can **[support its development](https://moamendaif.github.io/support/)**.
 
@@ -83,10 +83,10 @@ The app is free. If it helps you, you can **[support its development](https://mo
 ### Mac
 
 1. **[Download Musahf-Tajweed.dmg](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg)** (about 350 MB) and open it.
-2. Drag **Al-Mushaf Al-Mujawwad** onto the **Applications** folder.
-3. Open **Al-Mushaf Al-Mujawwad** from Applications or Launchpad.
+2. Drag **Mushaf Mujawwad** onto the **Applications** folder.
+3. Open **Mushaf Mujawwad** from Applications or Launchpad.
 4. The first time, macOS may say it can't verify the developer. This is normal for apps that don't come from the App Store. Click **Done**, then open
-   **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Al-Mushaf Al-Mujawwad. You only need to do this once.
+   **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Mushaf Mujawwad. You only need to do this once.
 
 > **Requirements:** macOS 14 Sonoma or later, on an Apple Silicon or Intel Mac.
 
@@ -95,7 +95,7 @@ The app is free. If it helps you, you can **[support its development](https://mo
 1. **[Download Musahf-Tajweed-Setup.exe](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe)** (about 400 MB) and open it.
 2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears because the app is new and not yet signed with a paid certificate.
 3. Click **Yes** to let the installer make changes, choose whether you want a desktop shortcut, and click **Install**.
-4. Open **Al-Mushaf Al-Mujawwad** from the Start menu.
+4. Open **Mushaf Mujawwad** from the Start menu.
 
 > **Requirements:** Windows 11, 64-bit (x64). The app uses Microsoft Edge WebView2, which comes with Windows 11.
 
@@ -136,13 +136,13 @@ If you have version 1.2.1 or earlier, install 1.3 once by hand: on the Mac, drag
 
 **Mac**
 
-1. Quit Al-Mushaf Al-Mujawwad.
-2. Move `/Applications/Al-Mushaf Al-Mujawwad.app` to the Trash.
+1. Quit Mushaf Mujawwad.
+2. Move `/Applications/Mushaf Mujawwad.app` to the Trash.
 3. Optional: delete `~/Library/Preferences/app.mushaf.viewer.plist` to erase bookmarks and your last page, and `~/Library/Application Support/Musahf Tajweed` if it exists.
 
 **Windows**
 
-1. Open **Settings → Apps → Installed apps**, find **Al-Mushaf Al-Mujawwad**, and click **Uninstall**.
+1. Open **Settings → Apps → Installed apps**, find **Mushaf Mujawwad**, and click **Uninstall**.
 2. Optional: delete the folder `%LOCALAPPDATA%\Musahf Tajweed` to erase bookmarks and your last page.
 
 ## FAQ
@@ -150,7 +150,7 @@ If you have version 1.2.1 or earlier, install 1.3 once by hand: on the Mac, drag
 <details>
 <summary><b>Why does macOS or Windows warn me when I open it?</b></summary>
 
-Al-Mushaf Al-Mujawwad is not distributed through the App Store or the Microsoft Store and isn't signed with a paid certificate yet, so your system asks you to confirm the first time. Download it only from this page.
+Mushaf Mujawwad is not distributed through the App Store or the Microsoft Store and isn't signed with a paid certificate yet, so your system asks you to confirm the first time. Download it only from this page.
 </details>
 
 <details>
@@ -173,7 +173,7 @@ From the verified [Tanzil](https://tanzil.net) Quran metadata, used unmodified. 
 
 ## Support
 
-Al-Mushaf Al-Mujawwad is free and has no ads. If you'd like to support its development, visit the **[support page](https://moamendaif.github.io/support/)**, or use the red **Support** button in the app.
+Mushaf Mujawwad is free and has no ads. If you'd like to support its development, visit the **[support page](https://moamendaif.github.io/support/)**, or use the red **Support** button in the app.
 
 Found a bug or have an idea? [Open an issue](https://github.com/moamendaif/Musahf-Tajweed/issues) or email **moamendaif@gmail.com**.
 
@@ -181,6 +181,6 @@ Found a bug or have an idea? [Open an issue](https://github.com/moamendaif/Musah
 
 <p align="center">
   Made by <a href="https://moamendaif.github.io"><b>Moamen Daif</b></a> · Daif Studio<br>
-  <sub>© 2026 Moamen Daif. All rights reserved. Al-Mushaf Al-Mujawwad is free to download and use; its source code is not public.<br>
+  <sub>© 2026 Moamen Daif. All rights reserved. Mushaf Mujawwad is free to download and use; its source code is not public.<br>
   Quran metadata © <a href="https://tanzil.net">Tanzil.net</a>, used under the Creative Commons Attribution 3.0 license.</sub>
 </p>
