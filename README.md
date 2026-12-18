@@ -82,20 +82,60 @@ The app is free. If it helps you, you can **[support its development](https://mo
 
 ### Mac
 
-1. **[Download Musahf-Tajweed.dmg](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg)** (about 350 MB) and open it.
-2. Drag **Mushaf Mujawwad** onto the **Applications** folder.
-3. Open **Mushaf Mujawwad** from Applications or Launchpad.
-4. The first time, macOS may say it can't verify the developer. This is normal for apps that don't come from the App Store. Click **Done**, then open
-   **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Mushaf Mujawwad. You only need to do this once.
+1. Download **[Musahf-Tajweed.dmg](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg)** (about 350 MB) and open it.
+2. Drag **Mushaf Mujawwad** onto the **Applications** folder, then eject the disk image.
+3. Open **Applications** and double-click **Mushaf Mujawwad**.
+
+#### The first time you open it: “Apple could not verify…”
+
+Mushaf Mujawwad is free and doesn’t come from the App Store, so it isn’t notarized by Apple. The first time you open it, macOS shows a message such as **“Mushaf Mujawwad” Not Opened** or **“Mushaf Mujawwad” can’t be opened because Apple cannot check it for malicious software**. This is expected. You allow the app once, and macOS remembers your choice.
+
+1. In that message, click **Done** (or **OK**). Don’t click **Move to Trash**.
+2. Open the **Apple menu → System Settings → Privacy & Security**.
+3. Scroll down to **Security**. You’ll see **“Mushaf Mujawwad” was blocked to protect your Mac** (or *was blocked from use because it is not from an identified developer*). Click **Open Anyway**.
+   The button only appears for about an hour after you try to open the app. If you don’t see it, double-click the app in Applications again, then come back here.
+4. Enter your Mac password or use Touch ID when asked.
+5. One more message appears. Click **Open Anyway** (or **Open**). The app starts, and from now on it opens normally with a double-click.
+
+> **On macOS 14 Sonoma** there's a shortcut: in **Applications**, Control-click (or right-click) **Mushaf Mujawwad**, choose **Open**, then click **Open** in the message. macOS 15 Sequoia removed this shortcut, so use the steps above there.
+
+<details>
+<summary><b>What if macOS says the app “is damaged and can’t be opened”?</b></summary>
+
+When you download from this page, this message usually comes from the download tag that macOS adds to the app, not from a broken file. To clear the tag:
+
+1. Make sure **Mushaf Mujawwad** is already in **Applications**.
+2. Open **Terminal**: press <kbd>⌘</kbd> + <kbd>Space</kbd>, type **Terminal** and press **Return**.
+3. Type `xattr -cr ` (with a space at the end), drag **Mushaf Mujawwad** from Applications into the Terminal window, and press **Return**. The line looks like this:
+   ```sh
+   xattr -cr "/Applications/Mushaf Mujawwad.app"
+   ```
+4. Close Terminal and open the app again. If the “Apple could not verify” message appears, follow the steps above.
+
+If macOS says the app **contains malware**, don’t open it. Move it to the Trash and report the problem.
+</details>
 
 > **Requirements:** macOS 14 Sonoma or later, on an Apple Silicon or Intel Mac.
 
 ### Windows
 
-1. **[Download Musahf-Tajweed-Setup.exe](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe)** (about 400 MB) and open it.
-2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears because the app is new and not yet signed with a paid certificate.
-3. Click **Yes** to let the installer make changes, choose whether you want a desktop shortcut, and click **Install**.
-4. Open **Mushaf Mujawwad** from the Start menu.
+1. Download **[Musahf-Tajweed-Setup.exe](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe)** (about 400 MB).
+2. **If your browser warns about the download.** The installer is new and isn’t signed with a paid certificate, so the browser may hold it back:
+   - **Microsoft Edge** says it *isn’t commonly downloaded*. Point to the download, click **…** (More actions) and choose **Keep**. If you see **Show more**, click it, then **Keep anyway**.
+   - **Google Chrome** says it’s *suspicious* or *may be dangerous*. In the downloads list, click **Keep** or **Download suspicious file**.
+3. Open the downloaded **.exe** file.
+4. **If Windows shows “Windows protected your PC”.** This blue window from Microsoft Defender SmartScreen appears for new apps and has only a **Don’t run** button at first. Click **More info**, check that the app name matches, then click **Run anyway**.
+5. **If Windows asks “Do you want to allow this app to make changes to your device?”**, click **Yes**.
+6. Choose whether you want a desktop shortcut, and click **Install**.
+7. Open **Mushaf Mujawwad** from the Start menu or the desktop shortcut.
+
+<details>
+<summary><b>What if Windows says “Smart App Control blocked an app” or “Part of this app has been blocked”?</b></summary>
+
+Smart App Control is a Windows 11 security feature that blocks every app without a paid signature, and it has no **Run anyway** button. The only way to install is to turn it off: open **Start → Windows Security → App & browser control → Smart App Control settings** and choose **Off**, then run the installer again. On some Windows versions you can’t turn Smart App Control back on without resetting Windows, so decide whether that suits you first.
+</details>
+
+If Windows Security or your antivirus reports a **threat**, stop and [open an issue](https://github.com/moamendaif/Musahf-Tajweed/issues).
 
 > **Requirements:** Windows 11, 64-bit (x64). The app uses Microsoft Edge WebView2, which comes with Windows 11.
 
