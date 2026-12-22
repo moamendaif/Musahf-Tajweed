@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest"><img src="https://img.shields.io/github/v/release/moamendaif/Musahf-Tajweed?label=version&color=C9A227" alt="Latest version"></a>
+  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest"><img src="https://img.shields.io/github/v/release/moamendaif/Musahf-Tajweed?label=Mac%20version&color=C9A227" alt="Latest Mac version"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-1F7A4D" alt="macOS 14 or later">
-  <img src="https://img.shields.io/badge/Windows-11-1F7A4D" alt="Windows 11">
+  <a href="https://apps.microsoft.com/detail/9PCWSRVLXR4D"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-1F7A4D" alt="Windows: on Microsoft Store"></a>
   <img src="https://img.shields.io/badge/price-free-C9A227" alt="Free">
   <a href="https://github.com/moamendaif/Musahf-Tajweed/releases"><img src="https://img.shields.io/github/downloads/moamendaif/Musahf-Tajweed/total?color=1F7A4D" alt="Downloads"></a>
 </p>
@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed.dmg"><b>⬇&nbsp; Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe"><b>⬇&nbsp; Download for Windows</b></a>
+  <a href="https://apps.microsoft.com/detail/9PCWSRVLXR4D"><b>Get it from Microsoft Store</b></a>
   &nbsp;·&nbsp;
   <a href="#install">How to install</a>
   &nbsp;·&nbsp;
@@ -48,7 +48,7 @@ The app is free. If it helps you, you can **[support its development](https://mo
 | **Remembers your place** | Opens on the page you last read. |
 | **Dark pages** | One click turns the pages dark for night reading. The Tajweed colors keep their meaning: only the paper and the black ink change. |
 | **Works offline** | Everything is inside the app. |
-| **Automatic updates** | New versions download and install by themselves. You can turn this off in Settings. |
+| **Automatic updates** | New versions install by themselves: from Microsoft Store on Windows, and from this page on the Mac, where you can turn this off in Settings. |
 
 ## High-resolution pages
 
@@ -119,25 +119,29 @@ If macOS says the app **contains malware**, don’t open it. Move it to the Tras
 
 ### Windows
 
-1. Download **[Musahf-Tajweed-Setup.exe](https://github.com/moamendaif/Musahf-Tajweed/releases/latest/download/Musahf-Tajweed-Setup.exe)** (about 400 MB).
-2. **If your browser warns about the download.** The installer is new and isn’t signed with a paid certificate, so the browser may hold it back:
-   - **Microsoft Edge** says it *isn’t commonly downloaded*. Point to the download, click **…** (More actions) and choose **Keep**. If you see **Show more**, click it, then **Keep anyway**.
-   - **Google Chrome** says it’s *suspicious* or *may be dangerous*. In the downloads list, click **Keep** or **Download suspicious file**.
-3. Open the downloaded **.exe** file.
-4. **If Windows shows “Windows protected your PC”.** This blue window from Microsoft Defender SmartScreen appears for new apps and has only a **Don’t run** button at first. Click **More info**, check that the app name matches, then click **Run anyway**.
-5. **If Windows asks “Do you want to allow this app to make changes to your device?”**, click **Yes**.
-6. Choose whether you want a desktop shortcut, and click **Install**.
-7. Open **Mushaf Mujawwad** from the Start menu or the desktop shortcut.
+The Windows app is published officially on Microsoft Store, which installs it and keeps it up to date.
+
+1. Open **[Al-Mushaf Al-Mujawwad on Microsoft Store](https://apps.microsoft.com/detail/9PCWSRVLXR4D)**. You can also open the **Microsoft Store** app from the Start menu and search for **Al-Mushaf Al-Mujawwad** or **المصحف المجود**. The publisher is **Moamen Daif**.
+2. On the web page, click the install button, and allow the browser to open **Microsoft Store** if it asks. In the Store app, click **Get** or **Install**. The app is free. The download is about 430 MB, because all the pages are inside it.
+3. Wait for the download to finish, then click **Open**. Later, open it from the Start menu.
+
+The app is checked and signed by Microsoft, so you don’t need to allow it in the browser or in SmartScreen.
 
 <details>
-<summary><b>What if Windows says “Smart App Control blocked an app” or “Part of this app has been blocked”?</b></summary>
+<summary><b>What if the Store page doesn’t open or the install doesn’t start?</b></summary>
 
-Smart App Control is a Windows 11 security feature that blocks every app without a paid signature, and it has no **Run anyway** button. The only way to install is to turn it off: open **Start → Windows Security → App & browser control → Smart App Control settings** and choose **Off**, then run the installer again. On some Windows versions you can’t turn Smart App Control back on without resetting Windows, so decide whether that suits you first.
+- Open **Microsoft Store** from the Start menu, go to **Downloads** (or **Library**) and check for updates, then try again.
+- If the Store asks you to sign in, use your Microsoft account.
+- On a work or school computer, the Store may be turned off. Ask the person who manages the computer.
 </details>
 
-If Windows Security or your antivirus reports a **threat**, stop and [open an issue](https://github.com/moamendaif/Musahf-Tajweed/issues).
+<details>
+<summary><b>I installed the Windows version from GitHub before. What should I do?</b></summary>
 
-> **Requirements:** Windows 11, 64-bit (x64). The app uses Microsoft Edge WebView2, which comes with Windows 11.
+New Windows versions come out on Microsoft Store only. Install the app from the Store, open it and check that your bookmarks are there. Then remove the old copy from **Settings → Apps → Installed apps**. If a bookmark is missing, note its page in the old copy and add it again in the new one before you remove the old copy.
+</details>
+
+> **Requirements:** Windows 11, 64-bit (x64). The Store also offers it for Windows 10 version 1809 or later, where it hasn’t been tested yet.
 
 ## How to use
 
@@ -157,20 +161,17 @@ If Windows Security or your antivirus reports a **threat**, stop and [open an is
 
 ## Update
 
-From version 1.3 the app updates itself. It checks for a new version a little after it opens and every few hours, downloads it in the background, and installs it:
+**Windows:** Microsoft Store updates the app for you. To check right away, open **Microsoft Store → Downloads** (or **Library**) and check for updates.
 
-- **Mac:** when you quit the app, or right away with **Restart to Update** in Settings.
-- **Windows:** when you close the app, or right away with **Restart to update** in Settings. Windows asks once for permission (**Yes**), because the app is installed in Program Files.
+**Mac:** the app updates itself. It checks for a new version a little after it opens and every few hours, downloads it in the background, and installs it when you quit the app, or right away with **Restart to Update** in Settings. Every update is signed, and the app checks the signature and the file before installing anything. You can turn automatic updates off, or check now, in **Settings → Updates**. Your bookmarks and last page are kept.
 
-Every update is signed, and the app checks the signature and the file before installing anything. You can turn automatic updates off, or check now, in **Settings → Updates**. Your bookmarks and last page are kept.
-
-If you have version 1.2.1 or earlier, install 1.3 once by hand: on the Mac, drag the new app to Applications and choose **Replace**; on Windows, run the new setup.
+If you have version 1.2.1 or earlier on the Mac, install the latest version once by hand: drag the new app to Applications and choose **Replace**.
 
 ## Privacy
 
 - **Nothing about you leaves your computer.** There are no analytics, ads or accounts.
-- The only internet request is the update check: the app reads two small files from this page's latest release on GitHub. It sends nothing about you or your reading. Turn off automatic updates in Settings to stop it.
-- Bookmarks and your last page are saved only on your computer: in the app's preferences on the Mac, and in `%LOCALAPPDATA%\Musahf Tajweed` on Windows.
+- On the Mac, the only internet request is the update check: the app reads two small files from this page's latest release on GitHub. It sends nothing about you or your reading. Turn off automatic updates in Settings to stop it. On Windows, Microsoft Store handles updates and optional support purchases.
+- Bookmarks and your last page are saved only on your computer: in the app's preferences on the Mac, and in the app's own data folder on Windows.
 
 ## Uninstall
 
@@ -182,15 +183,14 @@ If you have version 1.2.1 or earlier, install 1.3 once by hand: on the Mac, drag
 
 **Windows**
 
-1. Open **Settings → Apps → Installed apps**, find **Mushaf Mujawwad**, and click **Uninstall**.
-2. Optional: delete the folder `%LOCALAPPDATA%\Musahf Tajweed` to erase bookmarks and your last page.
+Open **Settings → Apps → Installed apps**, find the app (**المصحف المجود**), and click **Uninstall**. Copies installed from GitHub appear as **Mushaf Mujawwad**.
 
 ## FAQ
 
 <details>
-<summary><b>Why does macOS or Windows warn me when I open it?</b></summary>
+<summary><b>Why does macOS warn me when I open it?</b></summary>
 
-Mushaf Mujawwad is not distributed through the App Store or the Microsoft Store and isn't signed with a paid certificate yet, so your system asks you to confirm the first time. Download it only from this page.
+The Mac version isn't distributed through the App Store and isn't signed with a paid certificate yet, so macOS asks you to confirm the first time. Download it only from this page. The Windows version comes from Microsoft Store and doesn't show this warning.
 </details>
 
 <details>
